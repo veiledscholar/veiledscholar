@@ -8,7 +8,7 @@
 
 <div align=center>
 
-[tree](https://colormytree.me/2026/01M8T4W2DQK483TT9BF5WQ4QET) [atabook](https://veiledscholar.atabook.org) [carrd](https://veiledscholar.carrd.co) [pronouns](https://veiledscholar.pronouns.cc)
+[tree](https://colormytree.me/2026/01M8T4W2DQK483TT9BF5WQ4QET) [atabook](https://veiledscholar.atabook.org) [carrd](https://veiledscholar.carrd.co) [pronouns](https://pronouns.cc/@veiledscholar)
 
 
   <p align="center">
